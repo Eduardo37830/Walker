@@ -2,16 +2,16 @@
 
 Estudio de construcción de mundos (cianotipo, WALKER.md §14). Vite + React 19 + TypeScript, Tailwind v4 limitado a los tokens de `src/tokens.css`, tipografías locales (Recursive y Literata, sin CDN).
 
-El contrato con el backend está en `../docs/api.md` (REST + SSE). Esta interfaz no lo modifica.
+Consulta el [contrato de la API](../docs/api.md) para conocer los endpoints REST y los eventos SSE, y la [guía técnica](../docs/guia-tecnica.md) para ubicar cada vista en el flujo del programa.
 
 ## Cómo correrlo
 
 ```bash
-npm install
+npm ci
 
 # Con la API real (FastAPI en 127.0.0.1:8765)
-npm run dev                                  # http://localhost:5173
-VITE_API_URL=http://otra-maquina:8765 npm run dev
+npm run dev                                  # http://127.0.0.1:5173
+VITE_API_URL=http://127.0.0.1:8765 npm run dev # bash
 
 # Con el simulador local (solo desarrollo)
 VITE_MOCK=1 npm run dev                      # bash
@@ -21,9 +21,9 @@ npm run build    # tsc -b + vite build → dist/
 npm run lint     # oxlint
 ```
 
-Si `localhost` no responde en Windows, abre `http://[::1]:5173` (Vite escucha en IPv6).
+Vite escucha en `127.0.0.1` y usa el puerto 5173 por defecto. En PowerShell establece una URL de API personalizada con `$env:VITE_API_URL='http://127.0.0.1:8765'` antes de iniciar Vite. Si cambias el origen de la web, actualiza la lista de orígenes CORS en [api/main.py](../api/main.py).
 
-**Sin `VITE_MOCK` la app usa siempre la API real y jamás simula actividad.** El simulador solo se importa cuando `VITE_MOCK=1` y no entra en el build de producción. Si la API no responde, se muestra un aviso con qué hacer.
+La web usa la API real por defecto y muestra un aviso si falla la conexión. `VITE_MOCK=1` activa los datos simulados. Para compilar contra la API real, ejecuta `npm run build` con esa variable desactivada.
 
 ### Simulador («El Mar Partido»)
 
