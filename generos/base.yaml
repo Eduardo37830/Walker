@@ -1,0 +1,79 @@
+id: base
+descripcion: Tipos y relaciones universales que todo mundo tiene, sea cual sea su género.
+tipos:
+  - id: personaje
+    descripcion: Ser con voluntad propia (persona, criatura pensante, deidad, IA…).
+    esquema_atributos:
+      type: object
+      properties:
+        titulo: {type: string}
+        motivacion: {type: string}
+        rasgos: {type: array, items: {type: string}}
+  - id: lugar
+    descripcion: Cualquier sitio en cualquier escala (plano, planeta, región, ciudad, distrito).
+    esquema_atributos:
+      type: object
+      properties:
+        escala: {type: string, enum: [multiverso, plano, sistema, planeta, continente, archipielago, region, ciudad, distrito, sitio]}
+        poblacion: {type: integer, minimum: 0}
+        clima: {type: string}
+  - id: faccion
+    descripcion: Grupo organizado (reino, gremio, culto, corporación, tripulación…).
+    esquema_atributos:
+      type: object
+      properties:
+        motivacion: {type: string}
+        lema: {type: string}
+  - id: cultura
+    descripcion: Pueblo con costumbres, creencias y economía compartidas.
+    esquema_atributos:
+      type: object
+      properties:
+        religion: {type: string}
+        costumbres: {type: array, items: {type: string}}
+        economia: {type: string}
+  - id: evento
+    descripcion: Suceso fechado con participantes, causas y consecuencias.
+  - id: era
+    descripcion: Periodo histórico con nombre propio.
+  - id: idioma
+    descripcion: Lengua hablada o escrita.
+    temporal: false
+  - id: artefacto
+    descripcion: Objeto o construcción con identidad propia.
+    esquema_atributos:
+      type: object
+      properties:
+        material: {type: string}
+        poder: {type: string}
+  - id: sistema
+    descripcion: Sistema con leyes propias (una magia, una tecnología, un poder, una economía…).
+    temporal: false
+    esquema_atributos:
+      type: object
+      properties:
+        dominio: {type: string}
+        fuente: {type: string}
+        costo: {type: string}
+predicados:
+  - {id: ubicado_en, sujeto_tipos: [lugar, personaje, faccion, artefacto, cultura], objeto_tipos: [lugar], cardinalidad: "1", funcional_en: sujeto, descripcion: "Dónde está algo (un sitio a la vez)."}
+  - {id: miembro_de, sujeto_tipos: [personaje, faccion], objeto_tipos: [faccion, cultura], descripcion: "Pertenencia a un grupo."}
+  - {id: hijo_de, sujeto_tipos: [personaje], objeto_tipos: [personaje], inverso: padre_de, descripcion: "Filiación."}
+  - {id: padre_de, sujeto_tipos: [personaje], objeto_tipos: [personaje], inverso: hijo_de, descripcion: "Progenitor de."}
+  - {id: conyuge_de, sujeto_tipos: [personaje], objeto_tipos: [personaje], simetrico: true, descripcion: "Unión."}
+  - {id: aliado_de, sujeto_tipos: [personaje, faccion, cultura], objeto_tipos: [personaje, faccion, cultura], simetrico: true, descripcion: "Alianza."}
+  - {id: enemigo_de, sujeto_tipos: [personaje, faccion, cultura], objeto_tipos: [personaje, faccion, cultura], simetrico: true, descripcion: "Enemistad."}
+  - {id: gobierna, sujeto_tipos: [personaje, faccion], objeto_tipos: [lugar, faccion], cardinalidad: "1", funcional_en: objeto, descripcion: "Quién gobierna un lugar o grupo (uno a la vez)."}
+  - {id: lidera, sujeto_tipos: [personaje], objeto_tipos: [faccion], cardinalidad: "1", funcional_en: objeto, descripcion: "Liderazgo de un grupo (uno a la vez)."}
+  - {id: pertenece_a_cultura, sujeto_tipos: [personaje, faccion, lugar], objeto_tipos: [cultura], descripcion: "Origen cultural."}
+  - {id: habla, sujeto_tipos: [personaje, cultura], objeto_tipos: [idioma], descripcion: "Lengua que usa."}
+  - {id: posee, sujeto_tipos: [personaje, faccion], objeto_tipos: [artefacto], descripcion: "Posesión de un objeto."}
+  - {id: creado_por, sujeto_tipos: [artefacto, sistema, lugar, faccion], objeto_tipos: [personaje, faccion, cultura], descripcion: "Autoría."}
+  - {id: domina, sujeto_tipos: [personaje, faccion, cultura], objeto_tipos: [sistema], descripcion: "Sabe usar un sistema (magia, tecnología…)."}
+  - {id: posee_poder, sujeto_tipos: [personaje], objeto_tipos: [sistema, artefacto], descripcion: "Tiene un poder concreto."}
+  - {id: ocurre_en_era, sujeto_tipos: [evento], objeto_tipos: [era], cardinalidad: "1", descripcion: "Era a la que pertenece un evento."}
+  - {id: poblacion, sujeto_tipos: [lugar, faccion, cultura], descripcion: "Valor literal (número de habitantes o miembros)."}
+dominios_ley: [fisica, social, politica, economia]
+sugerencias_genesis:
+  - "¿Qué hace único a este mundo?"
+  - "¿Quién tiene el poder y quién lo desea?"

@@ -1,0 +1,13 @@
+id: postapocaliptico
+descripcion: Asentamientos, recursos escasos, mutaciones y ruinas.
+tipos:
+  - {id: asentamiento, padre: lugar, descripcion: "Asentamiento superviviente."}
+  - {id: recurso, padre: artefacto, descripcion: "Recurso escaso."}
+  - {id: mutacion, padre: sistema, descripcion: "Mutación con efectos y costos."}
+  - {id: ruina, padre: lugar, descripcion: "Ruina del mundo anterior."}
+predicados:
+  - {id: comercia, sujeto_tipos: [faccion, asentamiento], objeto_tipos: [faccion, asentamiento], simetrico: true, descripcion: "Comercio."}
+  - {id: saquea, sujeto_tipos: [faccion, personaje], objeto_tipos: [asentamiento, ruina], descripcion: "Saqueo."}
+  - {id: depende_de, sujeto_tipos: [asentamiento, faccion], objeto_tipos: [recurso], descripcion: "Dependencia de un recurso."}
+dominios_ley: [recursos, supervivencia]
+sugerencias_genesis: ["¿Qué se acabó primero?"]

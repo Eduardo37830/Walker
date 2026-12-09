@@ -1,0 +1,208 @@
+@import '@fontsource-variable/recursive/full.css';
+@import '@fontsource-variable/literata/index.css';
+@import '@fontsource-variable/literata/wght-italic.css';
+@import './tokens.css';
+@import 'tailwindcss';
+
+/* Tailwind solo conoce los tokens de Walker: sin paleta por defecto. */
+@theme inline {
+  --color-*: initial;
+  --color-prusia: var(--azul-prusia);
+  --color-hondo: var(--azul-hondo);
+  --color-abismo: var(--azul-abismo);
+  --color-realce: var(--azul-realce);
+  --color-tiza: var(--tiza);
+  --color-tiza-tenue: var(--tiza-tenue);
+  --color-cian: var(--cian-palido);
+  --color-linea: var(--linea);
+  --color-ocre: var(--ocre);
+  --color-ocre-velo: var(--ocre-velo);
+  --color-carmin: var(--carmin);
+  --color-carmin-claro: var(--carmin-claro);
+  --color-carmin-velo: var(--carmin-velo);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-ui: var(--fuente-ui);
+  --font-lore: var(--fuente-lore);
+
+  --text-2xs: var(--t-2);
+  --text-xs: var(--t-1);
+  --text-base: var(--t0);
+  --text-lg: var(--t1);
+  --text-xl: var(--t2);
+  --text-2xl: var(--t3);
+
+  --radius-plano: var(--radio);
+  --ease-plano: var(--curva);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  html {
+    font-size: 15px;
+  }
+  body {
+    margin: 0;
+    background: var(--azul-prusia);
+    color: var(--tiza);
+    font-family: var(--fuente-ui);
+    font-variation-settings: var(--casual);
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--cian-palido) 35%, transparent);
+  }
+  [tabindex='-1']:focus-visible {
+    box-shadow: none;
+  }
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--foco);
+    border-radius: var(--radio);
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--linea) transparent;
+  }
+}
+
+@layer components {
+  /* Cifras e ids: eje mono de Recursive */
+  .mono {
+    font-variation-settings: var(--mono);
+    font-feature-settings: 'tnum' 1;
+  }
+  /* Lore: Literata, interlineado 1,6, líneas ≤ 72 caracteres */
+  .lore {
+    font-family: var(--fuente-lore);
+    line-height: var(--interlineado-lore);
+    max-width: var(--medida-lore);
+  }
+  .rotulo {
+    font-size: var(--t-2);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cian-palido);
+    font-variation-settings: var(--mono);
+  }
+  .boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: var(--radio);
+    font-size: var(--t-1);
+    color: var(--tiza);
+    background: color-mix(in oklab, var(--cian-palido) 10%, transparent);
+    transition: background-color var(--dur-micro) var(--curva);
+  }
+  .boton:hover:not(:disabled) {
+    background: color-mix(in oklab, var(--cian-palido) 20%, transparent);
+  }
+  .boton-fantasma {
+    background: transparent;
+  }
+  /* Solo para lo que espera tu decisión */
+  .boton-decision {
+    background: var(--ocre);
+    color: var(--azul-hondo);
+    font-weight: 650;
+  }
+  .boton-decision:hover:not(:disabled) {
+    background: color-mix(in oklab, var(--ocre) 85%, var(--tiza));
+  }
+  .campo {
+    width: 100%;
+    background: var(--azul-abismo);
+    color: var(--tiza);
+    border-radius: var(--radio);
+    padding: 0.45rem 0.6rem;
+    font-size: var(--t-1);
+    border: 1px solid var(--linea);
+  }
+  .campo::placeholder {
+    color: var(--tiza-tenue);
+  }
+  .tecla {
+    font-variation-settings: var(--mono);
+    font-size: var(--t-2);
+    padding: 0.05rem 0.3rem;
+    border-radius: 3px;
+    border: 1px solid currentColor;
+    opacity: 0.85;
+  }
+  .solo-lector {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  /* Retícula de plano en el lienzo; --paso cambia con el zoom del grafo */
+  .reticula {
+    --paso: 28px;
+    background-color: var(--azul-prusia);
+    background-image:
+      linear-gradient(var(--reticula-mayor) 1px, transparent 1px),
+      linear-gradient(90deg, var(--reticula-mayor) 1px, transparent 1px),
+      linear-gradient(var(--reticula) 1px, transparent 1px),
+      linear-gradient(90deg, var(--reticula) 1px, transparent 1px);
+    background-size:
+      calc(var(--paso) * 5) calc(var(--paso) * 5),
+      calc(var(--paso) * 5) calc(var(--paso) * 5),
+      var(--paso) var(--paso),
+      var(--paso) var(--paso);
+  }
+}
+
+/* Modo sobrio: sin animaciones CSS ni transiciones */
+:root[data-movimiento='sobrio'] *,
+:root[data-movimiento='sobrio'] *::before,
+:root[data-movimiento='sobrio'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes latido {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.aparecer {
+  animation: aparecer var(--dur-trans) var(--curva) both;
+}
+.latido {
+  animation: latido 1.4s ease-in-out infinite;
+}

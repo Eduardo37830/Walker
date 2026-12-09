@@ -1,0 +1,15 @@
+{"id": "Q01", "mundo": "demo", "pregunta": "¿Quién gobernaba el Reino de Vaelm cuando cayó la Primera Luna?", "esperado": ["kethrin"]}
+{"id": "Q02", "mundo": "demo", "pregunta": "¿Quién gobierna Vaelm en el año 345?", "esperado": ["aldric"]}
+{"id": "Q03", "mundo": "demo", "pregunta": "¿De quién es hijo Aldric?", "esperado": ["kethrin"]}
+{"id": "Q04", "mundo": "demo", "pregunta": "¿Qué precio paga quien usa la Marea Rota?", "esperado": ["marea_rota"]}
+{"id": "Q05", "mundo": "demo", "pregunta": "¿Dónde funciona el Canto del Faro?", "esperado": ["faro_de_sal"]}
+{"id": "Q06", "mundo": "demo", "pregunta": "¿Quién capitanea La Gaviota Roja?", "esperado": ["sabeth"]}
+{"id": "Q07", "mundo": "demo", "pregunta": "¿Qué busca Ilen Varo?", "esperado": ["fosa_de_nerea"]}
+{"id": "Q08", "mundo": "demo", "pregunta": "¿Qué deidad adora el Culto del Abismo?", "esperado": ["vel_khar"]}
+{"id": "Q09", "mundo": "demo", "pregunta": "¿Cómo murió Kethrin?", "esperado": ["muerte_de_kethrin", "kethrin"]}
+{"id": "Q10", "mundo": "demo", "pregunta": "¿Contra quién luchó Vaelm en la Guerra de las Brumas?", "esperado": ["consejo_de_cumbre"]}
+{"id": "Q11", "mundo": "demo", "pregunta": "¿Quién lideraba la Hermandad del Faro en el año 330?", "esperado": ["maestre_oris"]}
+{"id": "Q12", "mundo": "kepler", "pregunta": "¿Quién comanda el Albatros?", "esperado": ["capitan_reyes"]}
+{"id": "Q13", "mundo": "kepler", "pregunta": "¿Qué hace falta para un salto de pliegue?", "esperado": ["salto_pliegue", "ancla_k1", "ancla_h1"]}
+{"id": "Q14", "mundo": "kepler", "pregunta": "¿Qué planeta coloniza la especie Velari?", "esperado": ["tessel"]}
+{"id": "Q15", "mundo": "kepler", "pregunta": "¿Contra quién está enfrentada la Concordia?", "esperado": ["libres_de_vega"]}

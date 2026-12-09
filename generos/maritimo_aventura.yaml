@@ -1,0 +1,38 @@
+id: maritimo_aventura
+descripcion: Archipiélagos, tripulaciones, rutas peligrosas y poderes con precio.
+tipos:
+  - id: isla
+    padre: lugar
+    descripcion: Isla o islote.
+    esquema_atributos:
+      type: object
+      properties:
+        mar: {type: string}
+  - id: mar
+    padre: lugar
+    descripcion: Mar, estrecho o corriente.
+  - id: barco
+    padre: artefacto
+    descripcion: Embarcación.
+    esquema_atributos:
+      type: object
+      properties:
+        clase: {type: string, enum: [balandra, galeon, fragata, otro]}
+        tripulacion_max: {type: integer, minimum: 1}
+  - id: tripulacion
+    padre: faccion
+    descripcion: Tripulación de un barco.
+  - id: fruto_poder
+    padre: artefacto
+    descripcion: Fruto o reliquia que concede un poder a cambio de un precio.
+predicados:
+  - {id: capitan_de, sujeto_tipos: [personaje], objeto_tipos: [barco, tripulacion], cardinalidad: "1", funcional_en: objeto, descripcion: "Capitanía (una por barco)."}
+  - {id: navega_por, sujeto_tipos: [barco], objeto_tipos: [mar], descripcion: "Rutas habituales."}
+  - {id: busca, sujeto_tipos: [personaje, faccion], objeto_tipos: [artefacto, lugar, personaje], descripcion: "Búsqueda o persecución."}
+  - {id: recompensa_por, sujeto_tipos: [faccion], objeto_tipos: [personaje], descripcion: "Recompensa ofrecida por alguien."}
+dominios_ley: [poder, navegacion, clima]
+plantillas_ley:
+  - "Quien obtiene un poder de {fuente} pierde {costo}."
+sugerencias_genesis:
+  - "¿Qué divide a los mares?"
+  - "¿Quién controla las rutas?"

@@ -1,0 +1,14 @@
+id: cyberpunk
+descripcion: Megaciudades, corporaciones, implantes y redes.
+tipos:
+  - {id: corporacion, padre: faccion, descripcion: "Corporación con poder político."}
+  - {id: implante, padre: artefacto, descripcion: "Modificación cibernética."}
+  - {id: red, padre: lugar, descripcion: "Red o espacio digital."}
+  - {id: distrito, padre: lugar, descripcion: "Distrito de una megaciudad."}
+  - {id: sindicato, padre: faccion, descripcion: "Organización criminal u obrera."}
+predicados:
+  - {id: empleado_de, sujeto_tipos: [personaje], objeto_tipos: [corporacion], descripcion: "Relación laboral."}
+  - {id: implantado_en, sujeto_tipos: [implante], objeto_tipos: [personaje], cardinalidad: "1", funcional_en: sujeto, descripcion: "Portador de un implante."}
+  - {id: controla_red, sujeto_tipos: [personaje, faccion], objeto_tipos: [red], cardinalidad: "1", funcional_en: objeto, descripcion: "Control de una red."}
+dominios_ley: [tecnologia, economia, legal]
+sugerencias_genesis: ["¿Qué compra el dinero que la ley no permite?"]

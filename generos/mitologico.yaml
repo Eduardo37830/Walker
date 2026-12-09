@@ -1,0 +1,13 @@
+id: mitologico
+descripcion: Panteones, héroes, monstruos y profecías.
+tipos:
+  - {id: panteon, padre: faccion, descripcion: "Conjunto de deidades."}
+  - {id: heroe, padre: personaje, descripcion: "Héroe de leyenda."}
+  - {id: monstruo, padre: personaje, descripcion: "Monstruo mítico."}
+  - {id: profecia, padre: artefacto, descripcion: "Profecía con condiciones."}
+predicados:
+  - {id: profetiza, sujeto_tipos: [personaje], objeto_tipos: [profecia], descripcion: "Autoría de una profecía."}
+  - {id: desciende_de, sujeto_tipos: [personaje], objeto_tipos: [personaje], descripcion: "Linaje divino."}
+  - {id: castiga, sujeto_tipos: [personaje, panteon], objeto_tipos: [personaje, lugar], descripcion: "Castigo divino."}
+dominios_ley: [destino, divino]
+sugerencias_genesis: ["¿Qué profecía nadie quiere que se cumpla?"]

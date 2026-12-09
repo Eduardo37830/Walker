@@ -1,0 +1,503 @@
+{
+ "mundo": {
+  "id": "kepler",
+  "nombre": "La Red de Kepler",
+  "generos": [
+   "ciencia_ficcion"
+  ],
+  "tono": "sobrio",
+  "escala": "sistema",
+  "premisa": "Una federación unida por balizas de salto; quien no tiene ancla, no existe."
+ },
+ "calendario": {
+  "id": "estandar",
+  "nombre": "Calendario Estándar",
+  "eras": [
+   {
+    "nombre": "Era Estándar",
+    "abrev": "EE",
+    "inicio_absoluto": 0,
+    "fin_absoluto": null
+   }
+  ]
+ },
+ "entidades": [
+  {
+   "id": "sol_kepler",
+   "tipo": "sistema_estelar",
+   "nombre": "Kepler Ámbar",
+   "resumen": "Enana naranja con tres planetas habitados.",
+   "atributos": {},
+   "nace_en": -4000,
+   "muere_en": null
+  },
+  {
+   "id": "sol_vega",
+   "tipo": "sistema_estelar",
+   "nombre": "Vega Fría",
+   "resumen": "Sistema remoto sin balizas; solo se llega a velocidad sublumínica.",
+   "atributos": {},
+   "nace_en": -4000,
+   "muere_en": null
+  },
+  {
+   "id": "sol_hadar",
+   "tipo": "sistema_estelar",
+   "nombre": "Hadar",
+   "resumen": "Sistema central de la Concordia.",
+   "atributos": {},
+   "nace_en": -4000,
+   "muere_en": null
+  },
+  {
+   "id": "tessel",
+   "tipo": "planeta",
+   "nombre": "Tessel",
+   "resumen": "Planeta océano de Kepler Ámbar con ciudades flotantes.",
+   "atributos": {},
+   "nace_en": -4000,
+   "muere_en": null
+  },
+  {
+   "id": "ruma",
+   "tipo": "planeta",
+   "nombre": "Ruma",
+   "resumen": "Planeta minero de Hadar, sede de la Concordia.",
+   "atributos": {},
+   "nace_en": -4000,
+   "muere_en": null
+  },
+  {
+   "id": "estacion_umbral",
+   "tipo": "estacion",
+   "nombre": "Estación Umbral",
+   "resumen": "Estación de paso en órbita de Tessel.",
+   "atributos": {},
+   "nace_en": 2190,
+   "muere_en": null
+  },
+  {
+   "id": "ancla_k1",
+   "tipo": "ancla_salto",
+   "nombre": "Ancla K-1",
+   "resumen": "Baliza de salto en órbita de Kepler Ámbar.",
+   "atributos": {},
+   "nace_en": 2200,
+   "muere_en": null
+  },
+  {
+   "id": "ancla_h1",
+   "tipo": "ancla_salto",
+   "nombre": "Ancla H-1",
+   "resumen": "Baliza de salto de Hadar, la más antigua.",
+   "atributos": {},
+   "nace_en": 2150,
+   "muere_en": null
+  },
+  {
+   "id": "salto_pliegue",
+   "tipo": "tecnologia",
+   "nombre": "Salto de Pliegue",
+   "resumen": "Viaje instantáneo entre sistemas; necesita un ancla activa en el destino.",
+   "atributos": {
+    "dominio": "tecnologia",
+    "costo": "energía y un ancla en destino"
+   },
+   "nace_en": 2140,
+   "muere_en": null
+  },
+  {
+   "id": "humanos",
+   "tipo": "especie",
+   "nombre": "Humanos",
+   "resumen": "Especie colonizadora, en su mayoría nacida fuera de la Tierra.",
+   "atributos": {
+    "esperanza_vida": 130
+   },
+   "nace_en": null,
+   "muere_en": null
+  },
+  {
+   "id": "velari",
+   "tipo": "especie",
+   "nombre": "Velari",
+   "resumen": "Especie anfibia nativa de Tessel; recuerdan por canciones.",
+   "atributos": {
+    "esperanza_vida": 300
+   },
+   "nace_en": null,
+   "muere_en": null
+  },
+  {
+   "id": "ines_okoro",
+   "tipo": "personaje",
+   "nombre": "Inés Okoro",
+   "resumen": "Piloto de salto, la mejor de su promoción.",
+   "atributos": {
+    "titulo": "Piloto",
+    "motivacion": "Llegar a Vega Fría"
+   },
+   "nace_en": 2180,
+   "muere_en": null
+  },
+  {
+   "id": "capitan_reyes",
+   "tipo": "personaje",
+   "nombre": "Capitán Reyes",
+   "resumen": "Comandante del Albatros; leal a la Concordia.",
+   "atributos": {
+    "titulo": "Capitán",
+    "motivacion": "Cumplir la misión sin perder a nadie"
+   },
+   "nace_en": 2165,
+   "muere_en": null
+  },
+  {
+   "id": "ia_sibila",
+   "tipo": "ia",
+   "nombre": "SIBILA",
+   "resumen": "IA de navegación que calcula los pliegues.",
+   "atributos": {
+    "motivacion": "Calcular el pliegue perfecto"
+   },
+   "nace_en": 2198,
+   "muere_en": null
+  },
+  {
+   "id": "albatros",
+   "tipo": "nave",
+   "nombre": "Albatros",
+   "resumen": "Crucero de exploración de la Concordia.",
+   "atributos": {
+    "clase": "exploracion",
+    "tripulacion_max": 40
+   },
+   "nace_en": 2196,
+   "muere_en": null
+  },
+  {
+   "id": "concordia",
+   "tipo": "faccion",
+   "nombre": "La Concordia",
+   "resumen": "Federación de sistemas unidos por las anclas de salto.",
+   "atributos": {
+    "motivacion": "Unir los sistemas bajo una sola red de anclas"
+   },
+   "nace_en": 2150,
+   "muere_en": null
+  },
+  {
+   "id": "libres_de_vega",
+   "tipo": "faccion",
+   "nombre": "Libres de Vega",
+   "resumen": "Colonos que rechazan las anclas y viven aislados.",
+   "atributos": {
+    "motivacion": "Vivir fuera de la red"
+   },
+   "nace_en": 2100,
+   "muere_en": null
+  }
+ ],
+ "eventos": [
+  {
+   "id": "primer_salto",
+   "nombre": "Primer Salto",
+   "resumen": "Primer salto de pliegue entre Hadar y Kepler.",
+   "anio_inicio": 2160,
+   "anio_fin": null,
+   "lugar_id": "sol_hadar",
+   "escala": "mundial",
+   "participantes": [
+    {
+     "entidad_id": "concordia",
+     "rol": "impulsora"
+    }
+   ],
+   "causas": [],
+   "acciones": [
+    {
+     "actor": "concordia",
+     "verbos": [
+      "saltar"
+     ],
+     "sistema": "salto_pliegue",
+     "costo": [
+      "energía"
+     ],
+     "objetivo": null,
+     "alcance_km": null,
+     "destino": "sol_hadar"
+    }
+   ]
+  },
+  {
+   "id": "botadura_albatros",
+   "nombre": "Botadura del Albatros",
+   "resumen": "El Albatros sale de los astilleros de Ruma.",
+   "anio_inicio": 2196,
+   "anio_fin": null,
+   "lugar_id": "ruma",
+   "escala": "local",
+   "participantes": [
+    {
+     "entidad_id": "capitan_reyes",
+     "rol": "capitan"
+    },
+    {
+     "entidad_id": "concordia",
+     "rol": "constructora"
+    }
+   ],
+   "causas": [
+    "primer_salto"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "instalacion_k1",
+   "nombre": "Instalación del Ancla K-1",
+   "resumen": "La Concordia instala la baliza K-1.",
+   "anio_inicio": 2200,
+   "anio_fin": null,
+   "lugar_id": "sol_kepler",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "concordia",
+     "rol": "constructora"
+    }
+   ],
+   "causas": [
+    "primer_salto"
+   ],
+   "acciones": []
+  }
+ ],
+ "hechos": [
+  {
+   "sujeto_id": "tessel",
+   "predicado": "orbita",
+   "objeto_id": "sol_kepler",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0001"
+  },
+  {
+   "sujeto_id": "ruma",
+   "predicado": "orbita",
+   "objeto_id": "sol_hadar",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0002"
+  },
+  {
+   "sujeto_id": "estacion_umbral",
+   "predicado": "orbita",
+   "objeto_id": "tessel",
+   "valor": null,
+   "valido_desde": 2190,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0003"
+  },
+  {
+   "sujeto_id": "ancla_k1",
+   "predicado": "ubicado_en",
+   "objeto_id": "sol_kepler",
+   "valor": null,
+   "valido_desde": 2200,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0004"
+  },
+  {
+   "sujeto_id": "ancla_h1",
+   "predicado": "ubicado_en",
+   "objeto_id": "sol_hadar",
+   "valor": null,
+   "valido_desde": 2150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0005"
+  },
+  {
+   "sujeto_id": "capitan_reyes",
+   "predicado": "comanda",
+   "objeto_id": "albatros",
+   "valor": null,
+   "valido_desde": 2196,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0006"
+  },
+  {
+   "sujeto_id": "ines_okoro",
+   "predicado": "tripula",
+   "objeto_id": "albatros",
+   "valor": null,
+   "valido_desde": 2201,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0007"
+  },
+  {
+   "sujeto_id": "ia_sibila",
+   "predicado": "tripula",
+   "objeto_id": "albatros",
+   "valor": null,
+   "valido_desde": 2198,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0008"
+  },
+  {
+   "sujeto_id": "concordia",
+   "predicado": "fabrica",
+   "objeto_id": "albatros",
+   "valor": null,
+   "valido_desde": 2196,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0009"
+  },
+  {
+   "sujeto_id": "concordia",
+   "predicado": "domina",
+   "objeto_id": "salto_pliegue",
+   "valor": null,
+   "valido_desde": 2150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0010"
+  },
+  {
+   "sujeto_id": "ines_okoro",
+   "predicado": "domina",
+   "objeto_id": "salto_pliegue",
+   "valor": null,
+   "valido_desde": 2200,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0011"
+  },
+  {
+   "sujeto_id": "ines_okoro",
+   "predicado": "de_especie",
+   "objeto_id": "humanos",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0012"
+  },
+  {
+   "sujeto_id": "capitan_reyes",
+   "predicado": "de_especie",
+   "objeto_id": "humanos",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0013"
+  },
+  {
+   "sujeto_id": "velari",
+   "predicado": "coloniza",
+   "objeto_id": "tessel",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0014"
+  },
+  {
+   "sujeto_id": "concordia",
+   "predicado": "gobierna",
+   "objeto_id": "ruma",
+   "valor": null,
+   "valido_desde": 2150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0015"
+  },
+  {
+   "sujeto_id": "concordia",
+   "predicado": "enemigo_de",
+   "objeto_id": "libres_de_vega",
+   "valor": null,
+   "valido_desde": 2170,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0016"
+  },
+  {
+   "sujeto_id": "libres_de_vega",
+   "predicado": "ubicado_en",
+   "objeto_id": "sol_vega",
+   "valor": null,
+   "valido_desde": 2100,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0017"
+  },
+  {
+   "sujeto_id": "capitan_reyes",
+   "predicado": "miembro_de",
+   "objeto_id": "concordia",
+   "valor": null,
+   "valido_desde": 2185,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0018"
+  },
+  {
+   "sujeto_id": "ines_okoro",
+   "predicado": "miembro_de",
+   "objeto_id": "concordia",
+   "valor": null,
+   "valido_desde": 2199,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0019"
+  }
+ ],
+ "leyes": [
+  {
+   "id": "L-001",
+   "sistema_id": "salto_pliegue",
+   "dominio": "tecnologia",
+   "tipo": "requisito",
+   "descripcion": "Ningún salto de pliegue sin un ancla activa en el sistema de destino.",
+   "expresion": {
+    "si": {
+     "==": [
+      {
+       "var": "uso.sistema"
+      },
+      "salto_pliegue"
+     ]
+    },
+    "entonces": {
+     "canon_existe": [
+      "ancla_salto",
+      {
+       "ubicado_en": {
+        "var": "uso.destino"
+       }
+      },
+      {
+       "vigente_en": {
+        "var": "evento.anio"
+       }
+      }
+     ]
+    }
+   },
+   "alcance": null
+  }
+ ]
+}

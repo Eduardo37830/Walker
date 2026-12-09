@@ -1,0 +1,47 @@
+id: ciencia_ficcion
+descripcion: Especies, naves, planetas y tecnologías con física propia.
+tipos:
+  - id: especie
+    descripcion: Especie biológica o sintética.
+    esquema_atributos:
+      type: object
+      properties:
+        biologia: {type: string}
+        esperanza_vida: {type: integer, minimum: 1}
+  - id: nave
+    padre: artefacto
+    descripcion: Nave espacial.
+    esquema_atributos:
+      type: object
+      properties:
+        clase: {type: string, enum: [caza, carguero, crucero, colonial, exploracion, otro]}
+        tripulacion_max: {type: integer, minimum: 1}
+  - id: planeta
+    padre: lugar
+    descripcion: Cuerpo planetario o luna.
+  - id: sistema_estelar
+    padre: lugar
+    descripcion: Estrella y sus cuerpos.
+  - id: estacion
+    padre: lugar
+    descripcion: Estación o hábitat artificial.
+  - id: ia
+    padre: personaje
+    descripcion: Inteligencia artificial con voluntad.
+  - id: tecnologia
+    padre: sistema
+    descripcion: Tecnología con reglas físicas y límites.
+  - id: ancla_salto
+    padre: artefacto
+    descripcion: Baliza que permite llegar por salto a un sistema.
+predicados:
+  - {id: tripula, sujeto_tipos: [personaje], objeto_tipos: [nave], descripcion: "Forma parte de la tripulación."}
+  - {id: comanda, sujeto_tipos: [personaje], objeto_tipos: [nave], cardinalidad: "1", funcional_en: objeto, descripcion: "Capitán de la nave (uno a la vez)."}
+  - {id: orbita, sujeto_tipos: [planeta, estacion], objeto_tipos: [sistema_estelar, planeta], cardinalidad: "1", funcional_en: sujeto, descripcion: "Órbita."}
+  - {id: coloniza, sujeto_tipos: [faccion, especie, cultura], objeto_tipos: [planeta, estacion], descripcion: "Colonización."}
+  - {id: fabrica, sujeto_tipos: [faccion, personaje], objeto_tipos: [nave, artefacto, tecnologia], descripcion: "Fabricación."}
+  - {id: de_especie, sujeto_tipos: [personaje], objeto_tipos: [especie], cardinalidad: "1", descripcion: "Especie a la que pertenece."}
+dominios_ley: [fisica, tecnologia, biologia]
+sugerencias_genesis:
+  - "¿Cómo se viaja entre estrellas y qué lo limita?"
+  - "¿Quién controla las rutas?"

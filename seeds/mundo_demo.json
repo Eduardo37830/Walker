@@ -1,0 +1,1335 @@
+{
+ "mundo": {
+  "id": "demo",
+  "nombre": "El Mar Partido",
+  "generos": [
+   "fantasia",
+   "maritimo_aventura"
+  ],
+  "tono": "épico melancólico",
+  "escala": "archipielago",
+  "premisa": "Un mar dividido por una corriente que cobra recuerdos; los dioses se hundieron en él y una de las dos lunas acaba de caer."
+ },
+ "calendario": {
+  "id": "computo_mareas",
+  "nombre": "Cómputo de las Mareas",
+  "eras": [
+   {
+    "nombre": "Era de las Mareas",
+    "abrev": "EM",
+    "inicio_absoluto": -1200,
+    "fin_absoluto": 0
+   },
+   {
+    "nombre": "Tras la Caída",
+    "abrev": "TC",
+    "inicio_absoluto": 0,
+    "fin_absoluto": null
+   }
+  ],
+  "meses": [
+   "Brasa",
+   "Niebla",
+   "Sal",
+   "Ceniza",
+   "Marea",
+   "Ocaso"
+  ],
+  "dias_por_mes": 60
+ },
+ "entidades": [
+  {
+   "id": "mar_partido",
+   "tipo": "mar",
+   "nombre": "Mar Partido",
+   "resumen": "Mar inmenso dividido en dos por una corriente que nunca se cruza sin pagar un precio.",
+   "atributos": {},
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "archipielago_sur",
+   "tipo": "lugar",
+   "nombre": "Archipiélago Sur",
+   "resumen": "Cadena de islas cálidas donde la Marea Rota es más fuerte.",
+   "atributos": {
+    "escala": "archipielago"
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "archipielago_norte",
+   "tipo": "lugar",
+   "nombre": "Archipiélago Norte",
+   "resumen": "Islas de hielo y niebla, gobernadas por consejos de ancianos.",
+   "atributos": {
+    "escala": "archipielago"
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "vaelm",
+   "tipo": "isla",
+   "nombre": "Vaelm",
+   "resumen": "Isla puerto, capital del reino del mismo nombre; sus muelles nunca duermen.",
+   "atributos": {
+    "poblacion": 40000,
+    "mar": "Mar Partido"
+   },
+   "nace_en": 100,
+   "muere_en": null
+  },
+  {
+   "id": "orla",
+   "tipo": "isla",
+   "nombre": "Orla",
+   "resumen": "Isla de salinas y astilleros; famosa por sus velas rojas.",
+   "atributos": {
+    "poblacion": 9000,
+    "mar": "Mar Partido"
+   },
+   "nace_en": 140,
+   "muere_en": null
+  },
+  {
+   "id": "cumbre_norte",
+   "tipo": "isla",
+   "nombre": "Cumbre Norte",
+   "resumen": "Isla helada coronada por un volcán dormido.",
+   "atributos": {
+    "poblacion": 4000
+   },
+   "nace_en": -300,
+   "muere_en": null
+  },
+  {
+   "id": "brumaria",
+   "tipo": "isla",
+   "nombre": "Brumaria",
+   "resumen": "Isla siempre cubierta de niebla; sus habitantes hablan en susurros.",
+   "atributos": {
+    "poblacion": 2500
+   },
+   "nace_en": -600,
+   "muere_en": null
+  },
+  {
+   "id": "faro_de_sal",
+   "tipo": "lugar",
+   "nombre": "Faro de Sal",
+   "resumen": "Faro de piedra blanca que guía a los barcos y guarda el Canto.",
+   "atributos": {
+    "escala": "sitio"
+   },
+   "nace_en": 150,
+   "muere_en": null
+  },
+  {
+   "id": "puerto_ceniza",
+   "tipo": "lugar",
+   "nombre": "Puerto Ceniza",
+   "resumen": "Puerto de Orla reconstruido tras un incendio.",
+   "atributos": {
+    "escala": "ciudad",
+    "poblacion": 6000
+   },
+   "nace_en": 210,
+   "muere_en": null
+  },
+  {
+   "id": "fosa_de_nerea",
+   "tipo": "mar",
+   "nombre": "Fosa de Nerea",
+   "resumen": "Abismo marino donde, según el culto, duerme la diosa.",
+   "atributos": {},
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "nerea",
+   "tipo": "deidad",
+   "nombre": "Nerea",
+   "resumen": "Diosa de las mareas; da y quita la memoria del mar.",
+   "atributos": {
+    "dominios": [
+     "mareas",
+     "memoria"
+    ]
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "astor",
+   "tipo": "deidad",
+   "nombre": "Astor",
+   "resumen": "Dios del faro y de la luz que guía; rival y hermano de Nerea.",
+   "atributos": {
+    "dominios": [
+     "luz",
+     "rutas"
+    ]
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "vel_khar",
+   "tipo": "deidad",
+   "nombre": "Vel Khar",
+   "resumen": "Deidad del abismo, adorada en secreto por quienes desean olvidar.",
+   "atributos": {
+    "dominios": [
+     "olvido",
+     "abismo"
+    ]
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "kethrin",
+   "tipo": "personaje",
+   "nombre": "Kethrin",
+   "resumen": "Reina de Vaelm que unió el sur tras la Caída de la Primera Luna.",
+   "atributos": {
+    "titulo": "Reina de Vaelm",
+    "motivacion": "Proteger el sur a cualquier costo"
+   },
+   "nace_en": 280,
+   "muere_en": 340
+  },
+  {
+   "id": "aldric",
+   "tipo": "personaje",
+   "nombre": "Aldric",
+   "resumen": "Hijo de Kethrin, rey de Vaelm; prudente y desconfiado de la magia.",
+   "atributos": {
+    "titulo": "Rey de Vaelm",
+    "motivacion": "Conservar el trono de su madre"
+   },
+   "nace_en": 300,
+   "muere_en": null
+  },
+  {
+   "id": "ilen_varo",
+   "tipo": "personaje",
+   "nombre": "Ilen Varo",
+   "resumen": "Navegante que domina la Marea Rota; ya ha olvidado el rostro de su padre.",
+   "atributos": {
+    "titulo": "la Navegante",
+    "motivacion": "Encontrar la Fosa de Nerea"
+   },
+   "nace_en": 318,
+   "muere_en": null
+  },
+  {
+   "id": "sabeth",
+   "tipo": "personaje",
+   "nombre": "Sabeth",
+   "resumen": "Capitana de La Gaviota Roja; contrabandista con código de honor.",
+   "atributos": {
+    "titulo": "Capitana",
+    "motivacion": "Libertad de las rutas"
+   },
+   "nace_en": 315,
+   "muere_en": null
+  },
+  {
+   "id": "maestre_oris",
+   "tipo": "personaje",
+   "nombre": "Maestre Oris",
+   "resumen": "Guardián del Faro de Sal y maestro del Canto del Faro.",
+   "atributos": {
+    "titulo": "Maestre",
+    "motivacion": "Que la luz no se apague"
+   },
+   "nace_en": 270,
+   "muere_en": 352
+  },
+  {
+   "id": "tavi",
+   "tipo": "personaje",
+   "nombre": "Tavi",
+   "resumen": "Cartógrafo de Orla que dibuja corrientes imposibles.",
+   "atributos": {
+    "motivacion": "Cartografiar el Mar Partido completo"
+   },
+   "nace_en": 322,
+   "muere_en": null
+  },
+  {
+   "id": "viuda_gris",
+   "tipo": "personaje",
+   "nombre": "La Viuda Gris",
+   "resumen": "Suma sacerdotisa del culto del abismo; nadie recuerda su nombre.",
+   "atributos": {
+    "motivacion": "Despertar a Vel Khar"
+   },
+   "nace_en": 290,
+   "muere_en": null
+  },
+  {
+   "id": "corvo",
+   "tipo": "personaje",
+   "nombre": "Corvo",
+   "resumen": "General de Aldric; veterano de la Guerra de las Brumas.",
+   "atributos": {
+    "titulo": "General",
+    "motivacion": "Servir a la corona de Vaelm"
+   },
+   "nace_en": 305,
+   "muere_en": null
+  },
+  {
+   "id": "mira_sal",
+   "tipo": "personaje",
+   "nombre": "Mira Sal",
+   "resumen": "Heredera del Consejo de Cumbre; negocia con todos y no confía en nadie.",
+   "atributos": {
+    "motivacion": "Independencia del norte"
+   },
+   "nace_en": 325,
+   "muere_en": null
+  },
+  {
+   "id": "reino_de_vaelm",
+   "tipo": "reino",
+   "nombre": "Reino de Vaelm",
+   "resumen": "Reino marítimo que domina las rutas del sur.",
+   "atributos": {
+    "motivacion": "Controlar el comercio del Mar Partido"
+   },
+   "nace_en": 120,
+   "muere_en": null
+  },
+  {
+   "id": "hermandad_faro",
+   "tipo": "orden_magica",
+   "nombre": "Hermandad del Faro",
+   "resumen": "Orden que custodia el Faro de Sal y su Canto.",
+   "atributos": {
+    "motivacion": "Mantener encendido el Faro de Sal"
+   },
+   "nace_en": 150,
+   "muere_en": null
+  },
+  {
+   "id": "cuervo_blanco",
+   "tipo": "tripulacion",
+   "nombre": "Tripulación del Cuervo Blanco",
+   "resumen": "Tripulación de Sabeth; mitad contrabandistas, mitad cartógrafos.",
+   "atributos": {
+    "motivacion": "Rutas libres de impuestos"
+   },
+   "nace_en": 335,
+   "muere_en": null
+  },
+  {
+   "id": "consejo_de_cumbre",
+   "tipo": "faccion",
+   "nombre": "Consejo de Cumbre",
+   "resumen": "Gobierno de ancianos del Archipiélago Norte.",
+   "atributos": {
+    "motivacion": "Mantener al norte fuera de las guerras del sur"
+   },
+   "nace_en": -200,
+   "muere_en": null
+  },
+  {
+   "id": "culto_del_abismo",
+   "tipo": "faccion",
+   "nombre": "Culto del Abismo",
+   "resumen": "Culto que ofrece recuerdos a Vel Khar a cambio de poder.",
+   "atributos": {
+    "motivacion": "Que todo el mar olvide"
+   },
+   "nace_en": 260,
+   "muere_en": null
+  },
+  {
+   "id": "islenos_de_sal",
+   "tipo": "cultura",
+   "nombre": "Isleños de Sal",
+   "resumen": "Pueblo del sur que entierra a sus muertos en el mar.",
+   "atributos": {
+    "religion": "Culto a Nerea",
+    "costumbres": [
+     "entierro marino",
+     "tatuajes de corrientes"
+    ],
+    "economia": "pesca y sal"
+   },
+   "nace_en": -900,
+   "muere_en": null
+  },
+  {
+   "id": "pueblo_de_bruma",
+   "tipo": "cultura",
+   "nombre": "Pueblo de Bruma",
+   "resumen": "Pueblo del norte que habla en susurros para no despertar al abismo.",
+   "atributos": {
+    "religion": "Temor a Vel Khar",
+    "costumbres": [
+     "silencio ritual"
+    ],
+    "economia": "ámbar y pieles"
+   },
+   "nace_en": -700,
+   "muere_en": null
+  },
+  {
+   "id": "lengua_marea",
+   "tipo": "idioma",
+   "nombre": "Lengua de la Marea",
+   "resumen": "Idioma común del Mar Partido, con palabras para cada tipo de ola.",
+   "atributos": {},
+   "nace_en": null,
+   "muere_en": null
+  },
+  {
+   "id": "corona_de_espuma",
+   "tipo": "reliquia",
+   "nombre": "Corona de Espuma",
+   "resumen": "Corona de los reyes de Vaelm; se dice que Nerea la tejió con espuma.",
+   "atributos": {
+    "poder": "Calmar tormentas una vez por generación"
+   },
+   "nace_en": 120,
+   "muere_en": null
+  },
+  {
+   "id": "gaviota_roja",
+   "tipo": "barco",
+   "nombre": "La Gaviota Roja",
+   "resumen": "Balandra veloz de velas rojas construida en Orla.",
+   "atributos": {
+    "clase": "balandra",
+    "tripulacion_max": 24
+   },
+   "nace_en": 330,
+   "muere_en": null
+  },
+  {
+   "id": "fruto_del_abismo",
+   "tipo": "fruto_poder",
+   "nombre": "Fruto del Abismo",
+   "resumen": "Fruto negro de la Fosa; concede hablar con las corrientes, pero quien lo come no puede nadar.",
+   "atributos": {
+    "poder": "Hablar con las corrientes"
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "marea_rota",
+   "tipo": "magia",
+   "nombre": "Marea Rota",
+   "resumen": "Magia de las corrientes: quien la usa paga con recuerdos propios.",
+   "atributos": {
+    "dominio": "magia",
+    "fuente": "Nerea",
+    "costo": "memoria"
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "canto_del_faro",
+   "tipo": "magia",
+   "nombre": "Canto del Faro",
+   "resumen": "Magia de luz y sonido; solo funciona cerca de un faro consagrado a Astor.",
+   "atributos": {
+    "dominio": "magia",
+    "fuente": "Astor",
+    "costo": "voz"
+   },
+   "nace_en": -1200,
+   "muere_en": null
+  },
+  {
+   "id": "era_de_las_mareas",
+   "tipo": "era",
+   "nombre": "Era de las Mareas",
+   "resumen": "Tiempo en que los dioses caminaban sobre el agua.",
+   "atributos": {},
+   "nace_en": -1200,
+   "muere_en": 0
+  },
+  {
+   "id": "tras_la_caida",
+   "tipo": "era",
+   "nombre": "Tras la Caída",
+   "resumen": "Era que empieza cuando los dioses se retiraron al mar.",
+   "atributos": {},
+   "nace_en": 0,
+   "muere_en": null
+  }
+ ],
+ "eventos": [
+  {
+   "id": "retirada_de_los_dioses",
+   "nombre": "Retirada de los Dioses",
+   "resumen": "Nerea y Astor se hunden en el mar y empieza la era Tras la Caída.",
+   "anio_inicio": 0,
+   "anio_fin": null,
+   "lugar_id": "mar_partido",
+   "escala": "cosmica",
+   "participantes": [
+    {
+     "entidad_id": "nerea",
+     "rol": "protagonista"
+    },
+    {
+     "entidad_id": "astor",
+     "rol": "protagonista"
+    }
+   ],
+   "causas": [],
+   "acciones": []
+  },
+  {
+   "id": "fundacion_de_vaelm",
+   "nombre": "Fundación de Vaelm",
+   "resumen": "Los isleños de sal levantan el primer muelle de Vaelm.",
+   "anio_inicio": 100,
+   "anio_fin": null,
+   "lugar_id": "vaelm",
+   "escala": "local",
+   "participantes": [
+    {
+     "entidad_id": "islenos_de_sal",
+     "rol": "fundadores"
+    }
+   ],
+   "causas": [
+    "retirada_de_los_dioses"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "consagracion_del_faro",
+   "nombre": "Consagración del Faro de Sal",
+   "resumen": "La Hermandad consagra el Faro de Sal a Astor.",
+   "anio_inicio": 150,
+   "anio_fin": null,
+   "lugar_id": "faro_de_sal",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "hermandad_faro",
+     "rol": "fundadores"
+    },
+    {
+     "entidad_id": "astor",
+     "rol": "invocado"
+    }
+   ],
+   "causas": [
+    "fundacion_de_vaelm"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "coronacion_de_kethrin",
+   "nombre": "Coronación de Kethrin",
+   "resumen": "Kethrin recibe la Corona de Espuma en Vaelm.",
+   "anio_inicio": 312,
+   "anio_fin": null,
+   "lugar_id": "vaelm",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "kethrin",
+     "rol": "coronada"
+    },
+    {
+     "entidad_id": "reino_de_vaelm",
+     "rol": "reino"
+    }
+   ],
+   "causas": [
+    "fundacion_de_vaelm"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "caida_primera_luna",
+   "nombre": "Caída de la Primera Luna",
+   "resumen": "Una de las dos lunas cae al Mar Partido y las mareas se rompen.",
+   "anio_inicio": 330,
+   "anio_fin": null,
+   "lugar_id": "mar_partido",
+   "escala": "mundial",
+   "participantes": [
+    {
+     "entidad_id": "kethrin",
+     "rol": "testigo"
+    },
+    {
+     "entidad_id": "nerea",
+     "rol": "afectada"
+    }
+   ],
+   "causas": [
+    "consagracion_del_faro"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "muerte_de_kethrin",
+   "nombre": "Muerte de Kethrin",
+   "resumen": "Kethrin muere al usar la Marea Rota para salvar Vaelm del maremoto.",
+   "anio_inicio": 340,
+   "anio_fin": null,
+   "lugar_id": "vaelm",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "kethrin",
+     "rol": "victima"
+    }
+   ],
+   "causas": [
+    "caida_primera_luna"
+   ],
+   "acciones": [
+    {
+     "actor": "kethrin",
+     "verbos": [
+      "invocar"
+     ],
+     "sistema": "marea_rota",
+     "costo": [
+      "memoria",
+      "vida"
+     ],
+     "objetivo": "vaelm",
+     "alcance_km": 4,
+     "destino": null
+    }
+   ]
+  },
+  {
+   "id": "coronacion_de_aldric",
+   "nombre": "Coronación de Aldric",
+   "resumen": "Aldric hereda la Corona de Espuma.",
+   "anio_inicio": 341,
+   "anio_fin": null,
+   "lugar_id": "vaelm",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "aldric",
+     "rol": "coronado"
+    }
+   ],
+   "causas": [
+    "muerte_de_kethrin"
+   ],
+   "acciones": []
+  },
+  {
+   "id": "guerra_de_las_brumas",
+   "nombre": "Guerra de las Brumas",
+   "resumen": "Vaelm y el Consejo de Cumbre combaten por las rutas del norte.",
+   "anio_inicio": 344,
+   "anio_fin": 347,
+   "lugar_id": "brumaria",
+   "escala": "regional",
+   "participantes": [
+    {
+     "entidad_id": "aldric",
+     "rol": "comandante"
+    },
+    {
+     "entidad_id": "corvo",
+     "rol": "general"
+    },
+    {
+     "entidad_id": "consejo_de_cumbre",
+     "rol": "enemigo"
+    }
+   ],
+   "causas": [
+    "coronacion_de_aldric"
+   ],
+   "acciones": []
+  }
+ ],
+ "hechos": [
+  {
+   "sujeto_id": "vaelm",
+   "predicado": "ubicado_en",
+   "objeto_id": "archipielago_sur",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0001"
+  },
+  {
+   "sujeto_id": "orla",
+   "predicado": "ubicado_en",
+   "objeto_id": "archipielago_sur",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0002"
+  },
+  {
+   "sujeto_id": "cumbre_norte",
+   "predicado": "ubicado_en",
+   "objeto_id": "archipielago_norte",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0003"
+  },
+  {
+   "sujeto_id": "brumaria",
+   "predicado": "ubicado_en",
+   "objeto_id": "archipielago_norte",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0004"
+  },
+  {
+   "sujeto_id": "faro_de_sal",
+   "predicado": "ubicado_en",
+   "objeto_id": "vaelm",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0005"
+  },
+  {
+   "sujeto_id": "puerto_ceniza",
+   "predicado": "ubicado_en",
+   "objeto_id": "orla",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0006"
+  },
+  {
+   "sujeto_id": "archipielago_sur",
+   "predicado": "ubicado_en",
+   "objeto_id": "mar_partido",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0007"
+  },
+  {
+   "sujeto_id": "archipielago_norte",
+   "predicado": "ubicado_en",
+   "objeto_id": "mar_partido",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0008"
+  },
+  {
+   "sujeto_id": "fosa_de_nerea",
+   "predicado": "ubicado_en",
+   "objeto_id": "mar_partido",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0009"
+  },
+  {
+   "sujeto_id": "reino_de_vaelm",
+   "predicado": "gobierna",
+   "objeto_id": "vaelm",
+   "valor": null,
+   "valido_desde": 120,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0010"
+  },
+  {
+   "sujeto_id": "kethrin",
+   "predicado": "gobierna",
+   "objeto_id": "reino_de_vaelm",
+   "valor": null,
+   "valido_desde": 312,
+   "valido_hasta": 340,
+   "certeza": "canon",
+   "id": "H-0011"
+  },
+  {
+   "sujeto_id": "aldric",
+   "predicado": "gobierna",
+   "objeto_id": "reino_de_vaelm",
+   "valor": null,
+   "valido_desde": 341,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0012"
+  },
+  {
+   "sujeto_id": "aldric",
+   "predicado": "hijo_de",
+   "objeto_id": "kethrin",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0013"
+  },
+  {
+   "sujeto_id": "consejo_de_cumbre",
+   "predicado": "gobierna",
+   "objeto_id": "cumbre_norte",
+   "valor": null,
+   "valido_desde": -200,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0014"
+  },
+  {
+   "sujeto_id": "mira_sal",
+   "predicado": "miembro_de",
+   "objeto_id": "consejo_de_cumbre",
+   "valor": null,
+   "valido_desde": 345,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0015"
+  },
+  {
+   "sujeto_id": "maestre_oris",
+   "predicado": "lidera",
+   "objeto_id": "hermandad_faro",
+   "valor": null,
+   "valido_desde": 310,
+   "valido_hasta": 352,
+   "certeza": "canon",
+   "id": "H-0016"
+  },
+  {
+   "sujeto_id": "maestre_oris",
+   "predicado": "miembro_de",
+   "objeto_id": "hermandad_faro",
+   "valor": null,
+   "valido_desde": 290,
+   "valido_hasta": 352,
+   "certeza": "canon",
+   "id": "H-0017"
+  },
+  {
+   "sujeto_id": "viuda_gris",
+   "predicado": "lidera",
+   "objeto_id": "culto_del_abismo",
+   "valor": null,
+   "valido_desde": 320,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0018"
+  },
+  {
+   "sujeto_id": "sabeth",
+   "predicado": "capitan_de",
+   "objeto_id": "gaviota_roja",
+   "valor": null,
+   "valido_desde": 335,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0019"
+  },
+  {
+   "sujeto_id": "sabeth",
+   "predicado": "capitan_de",
+   "objeto_id": "cuervo_blanco",
+   "valor": null,
+   "valido_desde": 335,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0020"
+  },
+  {
+   "sujeto_id": "tavi",
+   "predicado": "miembro_de",
+   "objeto_id": "cuervo_blanco",
+   "valor": null,
+   "valido_desde": 340,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0021"
+  },
+  {
+   "sujeto_id": "ilen_varo",
+   "predicado": "miembro_de",
+   "objeto_id": "cuervo_blanco",
+   "valor": null,
+   "valido_desde": 341,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0022"
+  },
+  {
+   "sujeto_id": "corvo",
+   "predicado": "miembro_de",
+   "objeto_id": "reino_de_vaelm",
+   "valor": null,
+   "valido_desde": 325,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0023"
+  },
+  {
+   "sujeto_id": "gaviota_roja",
+   "predicado": "navega_por",
+   "objeto_id": "mar_partido",
+   "valor": null,
+   "valido_desde": 330,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0024"
+  },
+  {
+   "sujeto_id": "islenos_de_sal",
+   "predicado": "adora",
+   "objeto_id": "nerea",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0025"
+  },
+  {
+   "sujeto_id": "reino_de_vaelm",
+   "predicado": "adora",
+   "objeto_id": "nerea",
+   "valor": null,
+   "valido_desde": 120,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0026"
+  },
+  {
+   "sujeto_id": "hermandad_faro",
+   "predicado": "adora",
+   "objeto_id": "astor",
+   "valor": null,
+   "valido_desde": 150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0027"
+  },
+  {
+   "sujeto_id": "culto_del_abismo",
+   "predicado": "adora",
+   "objeto_id": "vel_khar",
+   "valor": null,
+   "valido_desde": 260,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0028"
+  },
+  {
+   "sujeto_id": "pueblo_de_bruma",
+   "predicado": "adora",
+   "objeto_id": "vel_khar",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "disputado",
+   "id": "H-0029"
+  },
+  {
+   "sujeto_id": "nerea",
+   "predicado": "vinculado_a",
+   "objeto_id": "mar_partido",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0030"
+  },
+  {
+   "sujeto_id": "nerea",
+   "predicado": "vinculado_a",
+   "objeto_id": "fosa_de_nerea",
+   "valor": null,
+   "valido_desde": 0,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0031"
+  },
+  {
+   "sujeto_id": "astor",
+   "predicado": "vinculado_a",
+   "objeto_id": "faro_de_sal",
+   "valor": null,
+   "valido_desde": 150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0032"
+  },
+  {
+   "sujeto_id": "corona_de_espuma",
+   "predicado": "vinculado_a",
+   "objeto_id": "nerea",
+   "valor": null,
+   "valido_desde": 120,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0033"
+  },
+  {
+   "sujeto_id": "nerea",
+   "predicado": "enemigo_de",
+   "objeto_id": "vel_khar",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0034"
+  },
+  {
+   "sujeto_id": "nerea",
+   "predicado": "aliado_de",
+   "objeto_id": "astor",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": 0,
+   "certeza": "canon",
+   "id": "H-0035"
+  },
+  {
+   "sujeto_id": "reino_de_vaelm",
+   "predicado": "enemigo_de",
+   "objeto_id": "consejo_de_cumbre",
+   "valor": null,
+   "valido_desde": 344,
+   "valido_hasta": 347,
+   "certeza": "canon",
+   "id": "H-0036"
+  },
+  {
+   "sujeto_id": "reino_de_vaelm",
+   "predicado": "aliado_de",
+   "objeto_id": "hermandad_faro",
+   "valor": null,
+   "valido_desde": 150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0037"
+  },
+  {
+   "sujeto_id": "culto_del_abismo",
+   "predicado": "enemigo_de",
+   "objeto_id": "hermandad_faro",
+   "valor": null,
+   "valido_desde": 260,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0038"
+  },
+  {
+   "sujeto_id": "kethrin",
+   "predicado": "posee",
+   "objeto_id": "corona_de_espuma",
+   "valor": null,
+   "valido_desde": 312,
+   "valido_hasta": 340,
+   "certeza": "canon",
+   "id": "H-0039"
+  },
+  {
+   "sujeto_id": "aldric",
+   "predicado": "posee",
+   "objeto_id": "corona_de_espuma",
+   "valor": null,
+   "valido_desde": 341,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0040"
+  },
+  {
+   "sujeto_id": "ilen_varo",
+   "predicado": "domina",
+   "objeto_id": "marea_rota",
+   "valor": null,
+   "valido_desde": 336,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0041"
+  },
+  {
+   "sujeto_id": "kethrin",
+   "predicado": "domina",
+   "objeto_id": "marea_rota",
+   "valor": null,
+   "valido_desde": 300,
+   "valido_hasta": 340,
+   "certeza": "canon",
+   "id": "H-0042"
+  },
+  {
+   "sujeto_id": "maestre_oris",
+   "predicado": "domina",
+   "objeto_id": "canto_del_faro",
+   "valor": null,
+   "valido_desde": 295,
+   "valido_hasta": 352,
+   "certeza": "canon",
+   "id": "H-0043"
+  },
+  {
+   "sujeto_id": "hermandad_faro",
+   "predicado": "domina",
+   "objeto_id": "canto_del_faro",
+   "valor": null,
+   "valido_desde": 150,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0044"
+  },
+  {
+   "sujeto_id": "viuda_gris",
+   "predicado": "posee_poder",
+   "objeto_id": "fruto_del_abismo",
+   "valor": null,
+   "valido_desde": 318,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0045"
+  },
+  {
+   "sujeto_id": "ilen_varo",
+   "predicado": "busca",
+   "objeto_id": "fosa_de_nerea",
+   "valor": null,
+   "valido_desde": 341,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0046"
+  },
+  {
+   "sujeto_id": "viuda_gris",
+   "predicado": "busca",
+   "objeto_id": "corona_de_espuma",
+   "valor": null,
+   "valido_desde": 342,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0047"
+  },
+  {
+   "sujeto_id": "ilen_varo",
+   "predicado": "pertenece_a_cultura",
+   "objeto_id": "islenos_de_sal",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0048"
+  },
+  {
+   "sujeto_id": "kethrin",
+   "predicado": "pertenece_a_cultura",
+   "objeto_id": "islenos_de_sal",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0049"
+  },
+  {
+   "sujeto_id": "mira_sal",
+   "predicado": "pertenece_a_cultura",
+   "objeto_id": "pueblo_de_bruma",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0050"
+  },
+  {
+   "sujeto_id": "islenos_de_sal",
+   "predicado": "habla",
+   "objeto_id": "lengua_marea",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0051"
+  },
+  {
+   "sujeto_id": "pueblo_de_bruma",
+   "predicado": "habla",
+   "objeto_id": "lengua_marea",
+   "valor": null,
+   "valido_desde": null,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0052"
+  },
+  {
+   "sujeto_id": "vaelm",
+   "predicado": "poblacion",
+   "objeto_id": null,
+   "valor": "40000",
+   "valido_desde": 330,
+   "valido_hasta": null,
+   "certeza": "canon",
+   "id": "H-0053"
+  }
+ ],
+ "leyes": [
+  {
+   "id": "L-001",
+   "sistema_id": "marea_rota",
+   "dominio": "magia",
+   "tipo": "costo",
+   "descripcion": "Quien usa la Marea Rota paga con memoria, no puede dirigirla contra un dios y su alcance no supera 5 km.",
+   "expresion": {
+    "si": {
+     "==": [
+      {
+       "var": "uso.sistema"
+      },
+      "marea_rota"
+     ]
+    },
+    "entonces": {
+     "and": [
+      {
+       "in": [
+        "memoria",
+        {
+         "var": "uso.costo"
+        }
+       ]
+      },
+      {
+       "!=": [
+        {
+         "var": "uso.objetivo_tipo"
+        },
+        "deidad"
+       ]
+      },
+      {
+       "<=": [
+        {
+         "var": "uso.alcance_km"
+        },
+        5
+       ]
+      }
+     ]
+    }
+   },
+   "alcance": null
+  },
+  {
+   "id": "L-002",
+   "sistema_id": "canto_del_faro",
+   "dominio": "magia",
+   "tipo": "requisito",
+   "descripcion": "El Canto del Faro solo funciona en el Faro de Sal, el único faro consagrado a Astor.",
+   "expresion": {
+    "si": {
+     "==": [
+      {
+       "var": "uso.sistema"
+      },
+      "canto_del_faro"
+     ]
+    },
+    "entonces": {
+     "==": [
+      {
+       "var": "evento.lugar_id"
+      },
+      "faro_de_sal"
+     ]
+    }
+   },
+   "alcance": null
+  },
+  {
+   "id": "L-003",
+   "sistema_id": null,
+   "dominio": "poder",
+   "tipo": "prohibicion",
+   "descripcion": "Quien comió el Fruto del Abismo no puede nadar.",
+   "expresion": {
+    "si": {
+     "canon_hecho": [
+      {
+       "var": "actor"
+      },
+      "posee_poder",
+      "fruto_del_abismo"
+     ]
+    },
+    "entonces": {
+     "!": {
+      "in": [
+       "nadar",
+       {
+        "var": "accion.verbos"
+       }
+      ]
+     }
+    }
+   },
+   "alcance": null
+  },
+  {
+   "id": "L-004",
+   "sistema_id": null,
+   "dominio": "biologia",
+   "tipo": "invariante",
+   "descripcion": "Ningún mortal vive más de 120 años.",
+   "expresion": {
+    "si": {
+     "and": [
+      {
+       "==": [
+        {
+         "var": "entidad.tipo"
+        },
+        "personaje"
+       ]
+      },
+      {
+       "!=": [
+        {
+         "var": "entidad.muere_en"
+        },
+        null
+       ]
+      }
+     ]
+    },
+    "entonces": {
+     "<=": [
+      {
+       "var": "entidad.edad_final"
+      },
+      120
+     ]
+    }
+   },
+   "alcance": null
+  }
+ ]
+}

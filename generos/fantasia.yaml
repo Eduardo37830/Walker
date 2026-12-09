@@ -1,0 +1,41 @@
+id: fantasia
+descripcion: Magia con precio, dioses que intervienen, reinos y criaturas.
+tipos:
+  - id: deidad
+    padre: personaje
+    descripcion: Ser divino con dominios propios.
+    esquema_atributos:
+      type: object
+      properties:
+        dominios: {type: array, items: {type: string}}
+  - id: criatura
+    descripcion: Especie o bestia no humana.
+    esquema_atributos:
+      type: object
+      properties:
+        habitat: {type: string}
+        peligro: {type: integer, minimum: 0, maximum: 10}
+  - id: reino
+    padre: faccion
+    descripcion: Entidad política soberana.
+  - id: orden_magica
+    padre: faccion
+    descripcion: Grupo que estudia o custodia una magia.
+  - id: reliquia
+    padre: artefacto
+    descripcion: Objeto de poder mágico o sagrado.
+  - id: magia
+    padre: sistema
+    descripcion: Sistema mágico con fuente, costo y límites.
+predicados:
+  - {id: adora, sujeto_tipos: [personaje, faccion, cultura], objeto_tipos: [deidad], descripcion: "Culto a una deidad."}
+  - {id: canaliza, sujeto_tipos: [personaje, reliquia], objeto_tipos: [magia, deidad], descripcion: "Fuente de su poder."}
+  - {id: vinculado_a, sujeto_tipos: [reliquia, personaje, lugar], objeto_tipos: [personaje, deidad, lugar], descripcion: "Vínculo místico."}
+  - {id: habita, sujeto_tipos: [criatura], objeto_tipos: [lugar], descripcion: "Dónde vive una criatura."}
+dominios_ley: [magia, divino]
+plantillas_ley:
+  - "Quien usa {magia} paga con {costo}."
+  - "{magia} no puede afectar a {tipo}."
+sugerencias_genesis:
+  - "¿De dónde sale la magia y qué cuesta?"
+  - "¿Los dioses caminan entre mortales?"

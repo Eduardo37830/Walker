@@ -1,0 +1,66 @@
+/*
+ * Walker · tokens de diseño «cianotipo» (WALKER.md §14.3).
+ * Única fuente de color, tipografía y movimiento de la interfaz.
+ * Regla: el ocre es SOLO para lo que espera una decisión humana;
+ * el carmín es SOLO para errores y contradicciones.
+ * Los colores por tipo de entidad NO viven aquí: se derivan de la
+ * ontología del mundo en OKLCH (ver src/lib/colores.ts).
+ */
+:root {
+  /* Paleta base (§14.3) */
+  --azul-prusia: #173a5e; /* fondo de la aplicación */
+  --azul-hondo: #0f2a45; /* paneles laterales, cronoscopio */
+  --tiza: #eaf2f7; /* texto principal, trazos del grafo */
+  --cian-palido: #9cc3d9; /* texto secundario, retícula, bordes */
+  --ocre: #e8b04b; /* solo lo que espera tu decisión */
+  --carmin: #e0566a; /* solo errores y contradicciones */
+
+  /* Derivados (mezclas de la paleta base; no son colores nuevos) */
+  --azul-abismo: color-mix(in oklab, var(--azul-hondo) 70%, black); /* fondo de hojas y menús */
+  --azul-realce: color-mix(in oklab, var(--azul-prusia) 82%, var(--cian-palido)); /* hover/selección */
+  --linea: color-mix(in oklab, var(--cian-palido) 22%, transparent); /* separadores finos */
+  --reticula: color-mix(in oklab, var(--cian-palido) 9%, transparent);
+  --reticula-mayor: color-mix(in oklab, var(--cian-palido) 16%, transparent);
+  --tiza-tenue: color-mix(in oklab, var(--tiza) 55%, transparent);
+  --ocre-velo: color-mix(in oklab, var(--ocre) 14%, transparent);
+  --carmin-velo: color-mix(in oklab, var(--carmin) 16%, transparent);
+  --carmin-claro: color-mix(in oklab, var(--carmin) 62%, var(--tiza)); /* texto carmín con contraste AA */
+
+  /* Tipografía (§14.3): Recursive para la interfaz, Literata para el lore */
+  --fuente-ui: 'Recursive Variable', system-ui, sans-serif;
+  --fuente-lore: 'Literata Variable', Georgia, serif;
+  --mono: 'MONO' 1, 'CASL' 0;
+  --casual: 'MONO' 0, 'CASL' 0.6;
+
+  /* Escala modular 1,25 */
+  --t-2: 0.64rem;
+  --t-1: 0.8rem;
+  --t0: 1rem;
+  --t1: 1.25rem;
+  --t2: 1.5625rem;
+  --t3: 1.953rem;
+  --interlineado-lore: 1.6;
+  --medida-lore: 72ch;
+
+  /* Movimiento (§14.6) */
+  --dur-micro: 160ms; /* microinteracciones 120–200 ms */
+  --dur-trans: 380ms; /* transiciones 300–450 ms */
+  --dur-coreo: 1100ms; /* coreografías ≤ 1,2 s */
+  --curva: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --curva-salida: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Geometría */
+  --radio: 6px;
+  --barra-alto: 3rem;
+  --crono-alto: 10rem;
+  --col-izq: 22rem;
+  --col-der: 22rem;
+  --foco: 0 0 0 2px var(--azul-hondo), 0 0 0 4px var(--tiza);
+}
+
+/* Modo de movimiento sobrio: lo activa prefers-reduced-motion o el usuario */
+:root[data-movimiento='sobrio'] {
+  --dur-micro: 0ms;
+  --dur-trans: 0ms;
+  --dur-coreo: 0ms;
+}

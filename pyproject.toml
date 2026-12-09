@@ -1,0 +1,48 @@
+[project]
+name = "walker"
+version = "0.1.0"
+description = "Walker · Arquitecto de mundos ficticios (sistema multiagente local)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "langgraph>=1.0",
+  "langgraph-checkpoint-sqlite",
+  "langchain-core>=1.0",
+  "langchain-openai>=1.0",      # LM Studio y cualquier API compatible con OpenAI
+  "openai>=1.0",
+  "pydantic>=2",
+  "pydantic-settings>=2",
+  "networkx",
+  "lancedb",
+  "pyarrow",
+  "pandas",
+  "fastapi",
+  "uvicorn[standard]",
+  "sse-starlette",
+  "python-dotenv",
+  "pyyaml",
+  "jsonschema",
+]
+
+[project.optional-dependencies]
+# Proveedores por API con SDK propio (opcionales; el adapter los importa solo si se usan)
+anthropic = ["langchain-anthropic>=1.0"]
+google = ["langchain-google-genai>=3.0"]
+dev = ["pytest", "ruff", "httpx"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["walker*", "api*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["vivo: requiere un servidor LLM real (LM Studio o API); se omite si no responde"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

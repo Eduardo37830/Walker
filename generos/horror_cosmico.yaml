@@ -1,0 +1,13 @@
+id: horror_cosmico
+descripcion: Entidades exteriores, cultos y conocimiento que cuesta la cordura.
+tipos:
+  - {id: entidad_exterior, padre: personaje, descripcion: "Ser ajeno al orden del mundo."}
+  - {id: culto, padre: faccion, descripcion: "Culto secreto."}
+  - {id: grimorio, padre: artefacto, descripcion: "Libro de saber prohibido."}
+  - {id: plano, padre: lugar, descripcion: "Plano de existencia."}
+predicados:
+  - {id: venera, sujeto_tipos: [personaje, culto], objeto_tipos: [entidad_exterior], descripcion: "Veneración."}
+  - {id: corrompe, sujeto_tipos: [entidad_exterior, grimorio], objeto_tipos: [personaje, lugar], descripcion: "Corrupción."}
+  - {id: conoce_secreto, sujeto_tipos: [personaje], objeto_tipos: [grimorio, entidad_exterior], descripcion: "Saber prohibido."}
+dominios_ley: [cordura, contacto]
+sugerencias_genesis: ["¿Qué hay más allá y quién lo sabe?"]
